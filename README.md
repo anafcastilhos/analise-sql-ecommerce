@@ -19,8 +19,6 @@ São 6 tabelas:
 | `indicacoes` | id_indicacao, id_cliente_indicador, id_cliente_indicado, credito_gerado |
 | `cupons_boas_vindas` | id_cupom, id_cliente, valor |
 
-
-
 ## Perguntas respondidas
 
 **Clientes e localização**
