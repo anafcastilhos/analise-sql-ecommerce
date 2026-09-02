@@ -19,7 +19,7 @@ São 6 tabelas:
 | `indicacoes` | id_indicacao, id_cliente_indicador, id_cliente_indicado, credito_gerado |
 | `cupons_boas_vindas` | id_cupom, id_cliente, valor |
 
-Duas coisas que notei nos dados ao longo da análise: todos os clientes cadastrados são do RS e a coluna `faixa_cliente` está vazia em todas as linhas, então troquei as perguntas que dependiam disso por perguntas sobre cidade. Também reparei que a tabela `cupons_boas_vindas` tem `id_cliente` que não existe na tabela `clientes`, uma inconsistência nos dados que vale registrar.
+
 
 ## Perguntas respondidas
 
